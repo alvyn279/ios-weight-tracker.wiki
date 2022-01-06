@@ -1,10 +1,10 @@
 # Health app
 
-### Diagram
+## Diagram
 
 ![img](https://raw.githubusercontent.com/alvyn279/draw-io-diagrams/master/weight-uploader-app/hld-Page-2.drawio.png)
 
-### Authorization flow
+## Authorization flow
 
 1. Open app.
 1. Check HealthKit is available (IsAvailable).
@@ -15,7 +15,7 @@
     1. If no read, but write, will have to technically operate without knowledge.
 1. Redirect to app
 
-#### Hints
+### Hints
 
 - Missing data
     > If you are observing missing weight data from other sources, please make sure you have granted WeightTracker the correct read permissions (“ALLOW “WEIGHTTRACKER” TO READ) in Settings > Health > Data Access & Devices > WeightTracker.
@@ -24,7 +24,7 @@
     > Please allow all operations to your Apple Health app in Settings > Health > Data Access & Devices > WeightTracker.
 
 
-### Limitations
+## Limitations
 
 `isAvailable` - HealthKit is not available on iPad.
 https://developer.apple.com/documentation/healthkit/hkhealthstore/1614180-ishealthdataavailable
@@ -34,5 +34,5 @@ https://developer.apple.com/documentation/healthkit/hkhealthstore/1614180-isheal
 https://developer.apple.com/documentation/healthkit/hkhealthstore/1614154-authorizationstatusfortype?language=objc
 
 
-### Resources
+## Resources
 - [Wrapper for HealthKit SDK for React Native](https://github.com/agencyenterprise/react-native-health)

@@ -1,4 +1,4 @@
-## Health app
+# Health app
 
 ### Diagram
 

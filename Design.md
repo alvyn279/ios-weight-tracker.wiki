@@ -9,7 +9,7 @@
 1. Open app.
 1. Check HealthKit is available (IsAvailable).
     1. If no, show App not supported on iPad.
-1. [First time] Ask for permissions (InitHealthKit, built-in method will automatically skip if already prompted)
+1. Ask for permissions (InitHealthKit, built-in method will automatically skip if already prompted)
 1. Check for permissions (AuthStatus)
     1. If no write permissions, show a page that prompts for the permissions.
     1. If no read, but write, will have to technically operate without knowledge.
